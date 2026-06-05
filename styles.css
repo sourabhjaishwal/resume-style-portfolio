@@ -1,0 +1,135 @@
+/* Import Font */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap');
+
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+body,
+html {
+    background-color: #f7f7f7;
+    color: #000;
+    line-height: 1.6;
+}
+
+/* Header Section */
+.header-section {
+    width: 100%;
+    background-color: #18182e;
+    padding: 5rem 1rem;
+    text-align: center;
+}
+
+.header-label h1 {
+    color: white;
+    font-size: 3rem;
+    text-transform: uppercase;
+}
+
+.header-label p {
+    color: white;
+    font-size: 1.2rem;
+    font-style: italic;
+    margin-top: 8px;
+}
+
+/* Main Layout */
+.main-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.content-section {
+    width: 100%;
+    max-width: 1000px;
+    padding: 1.5rem;
+}
+
+/* All Sections */
+.about-section,
+.education-section,
+.skills-section,
+.project-section,
+.contact-section {
+    margin: 20px 0;
+    text-align: center;
+}
+
+/* Card Style, Card Colors and Labels */
+.card {
+    width: 100%;
+    padding: 2rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card.white {
+    background-color: #ffffff;
+}
+
+.card.blue {
+    background-color: #e1f3ff;
+}
+
+.card.yellow {
+    background-color: #fffce1;
+}
+
+.card.purple {
+    background-color: #f9ecff;
+}
+
+.card.green {
+    background-color: #d8ffde;
+}
+
+.label {
+    width: 100%;
+    max-width: 600px;
+    background-color: #ffffff;
+    padding: 0.8rem;
+    margin: 5px 0;
+    border-radius: 5px;
+}
+
+/* Headings and Text */
+h2 {
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+/* Skills Section */
+.skills-section .label p {
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* Project Section */
+.project-section .label {
+    font-style: italic;
+}
+
+/* Footer Section */
+.footer-section {
+    width: 100%;
+    background-color: #18182e;
+    padding: 1.5rem 0;
+    text-align: center;
+}
+
+.footer-label p {
+    color: white;
+    font-size: 0.9rem;
+}
