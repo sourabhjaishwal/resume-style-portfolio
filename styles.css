@@ -61,6 +61,7 @@ html {
 }
 
 /* Card Style, Card Colors and Labels */
+
 .card {
     width: 100%;
     padding: 2rem;
@@ -68,6 +69,12 @@ html {
     display: flex;
     flex-direction: column;
     align-items: center;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
 }
 
 .card.white {
@@ -132,4 +139,56 @@ p {
 .footer-label p {
     color: white;
     font-size: 0.9rem;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .header-label h1 {
+        font-size: 2rem;
+    }
+
+    .header-label p {
+        font-size: 1rem;
+    }
+
+    .content-section {
+        padding: 1rem;
+    }
+
+    .card {
+        padding: 1.5rem;
+    }
+
+    .label {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .header-section {
+        padding: 3rem 1rem;
+    }
+
+    .header-label h1 {
+        font-size: 1.6rem;
+    }
+
+    .header-label p {
+        font-size: 0.9rem;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    .card {
+        padding: 1rem;
+    }
+
+    .label {
+        padding: 0.7rem;
+    }
 }

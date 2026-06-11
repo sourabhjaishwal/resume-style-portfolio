@@ -1,22 +1,59 @@
-# Resume Website
+# Resume Style Portfolio
 
-This is a simple resume website created using HTML and CSS.  
-I built this project to practice basic webpage structure and styling.
-
-## Technologies Used
-
-- HTML
-- CSS
+A simple resume style portfolio website built using HTML and CSS.
 
 ## Features
 
+- Clean UI
+- Resume Style Layout
+- Colorful Sections
+- Hover Effects
+- Modern Typography
+- Basic Responsive Design
+
+## Technologies Used
+
+- HTML5
+- CSS3
+
+## Sections
+
+- Header
 - About Me
 - Education
 - Skills
 - Projects
-- Contact section
+- Contact
 - Footer
 
-## Note
+## Project Structure
 
-This project is created for learning and practice purposes.
+resume-style-portfolio/
+│
+├── index.html
+├── styles.css
+└── README.md
+
+## How to Run
+
+1. Download the project.
+2. Open in VS Code.
+3. Open index.html in browser.
+
+## Learning Outcomes
+
+- Semantic HTML
+- Responsive Design
+- CSS Layouts
+- Hover Effects
+- Typography and Spacing
+- Reusable CSS Classes
+
+## Future Improvements
+
+- Add Profile Image
+- Download Resume Button
+- Dark Mode
+- Project Links
+- Social Media Icons
+- Contact Form
