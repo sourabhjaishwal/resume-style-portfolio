@@ -30,6 +30,7 @@ A simple resume style portfolio website built using HTML and CSS.
 
 resume-style-portfolio/
 │
+├── assets
 ├── index.html
 ├── styles.css
 └── README.md
